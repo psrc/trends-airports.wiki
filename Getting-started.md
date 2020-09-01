@@ -19,6 +19,6 @@ New libraries may be added with any code update. If you are unsure exactly which
 1. In the RStudio IDE click on `File`, `Open Project`
 2. Navigate into `trends-airports` directory
 3. Select the `trends-airports.Rproj` file
-4. In the pane containing `Files, Plots, Packages...` tabs, click on tab `Files`.
-    *The root directory is `trends-airports` and you can see files and sub-directories
+4. In the pane containing `Files, Plots, Packages...` tabs, click on tab `Files`.  
+    * The root directory is `trends-airports` and you can see files and sub-directories
 
