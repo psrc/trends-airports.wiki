@@ -1,0 +1,19 @@
+Download R, RStudio IDE, and Git if necessary
+
+### Pull Repo
+If the repo already exists on your machine, you'll need to `pull` the repo to update it with the latest code:
+1. Open Git
+2. Navigate to the `trends-airports` directory wherever that may exist:
+    * `pwd` will list the directory that you are current in
+    * Use `cd` and a path with forward slashes to tell the machine where to go
+        - `cd Desktop/trends-airports`
+3. Type `git pull origin master`
+
+### Installing packages
+New libraries may be added with any code update. If you are unsure exactly which library is missing, you can re-install all the libraries.
+1. Open RStudio IDE
+2. Copy and paste the line below into the console:
+    * `install.packages(c('data.table', 'tidyverse', 'DBI', 'odbc', 'openxlsx', 'plotly', 'here'))`
+
+### Open the project
+
