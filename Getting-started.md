@@ -1,4 +1,4 @@
-Download R, RStudio IDE, and Git if necessary
+Download [R](https://cloud.r-project.org/), [RStudio IDE (Desktop)](https://rstudio.com/products/rstudio/download/#download), and [Git](https://git-scm.com/download/win) if necessary
 
 ### Pull Repo
 If the repo already exists on your machine, you'll need to `pull` the repo to update it with the latest code:
