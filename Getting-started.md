@@ -13,10 +13,12 @@ If the repo already exists on your machine, you'll need to `pull` the repo to up
 New libraries may be added with any code update. If you are unsure exactly which library is missing, you can re-install all the libraries.
 1. Open RStudio IDE
 2. Copy and paste the line below into the console:
-    * `install.packages(c('data.table', 'tidyverse', 'DBI', 'odbc', 'openxlsx', 'plotly', 'here'))`
+    * `install.packages(c('data.table', 'tidyverse', 'DBI', 'odbc', 'openxlsx', 'plotly', 'here'), dependencies = TRUE)`
 
 ### Open the project
 1. In the RStudio IDE click on `File`, `Open Project`
 2. Navigate into `trends-airports` directory
 3. Select the `trends-airports.Rproj` file
+4. In the pane containing `Files, Plots, Packages...` tabs, click on tab `Files`.
+    *The root directory is `trends-airports` and you can see files and sub-directories
 
