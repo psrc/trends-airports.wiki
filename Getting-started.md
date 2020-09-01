@@ -16,4 +16,7 @@ New libraries may be added with any code update. If you are unsure exactly which
     * `install.packages(c('data.table', 'tidyverse', 'DBI', 'odbc', 'openxlsx', 'plotly', 'here'))`
 
 ### Open the project
+1. In the RStudio IDE click on `File`, `Open Project`
+2. Navigate into `trends-airports` directory
+3. Select the `trends-airports.Rproj` file
 
